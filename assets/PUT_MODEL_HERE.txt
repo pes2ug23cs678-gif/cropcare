@@ -1,0 +1,8 @@
+Copy your exported model here as:   model.onnx
+
+That is the file you downloaded from Colab (the export_onnx.py output).
+It MUST be named exactly  model.onnx  and sit in this assets/ folder,
+because pubspec.yaml bundles  assets/model.onnx  into the app.
+
+classes.json in this folder already lists the 18 classes in the trained
+order. If your exported classes.json differs, overwrite this one with it.

@@ -1,0 +1,34 @@
+name: cropcare
+description: "CropCare — offline on-device crop-leaf disease doctor (tomato, potato, rice, cotton)."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # On-device inference — ONNX Runtime via FFI. Supports Android, Windows, Linux.
+  onnxruntime: ^1.4.1
+
+  # Image decode / resize / pixel access (pure Dart, all platforms).
+  image: ^4.2.0
+
+  # Pick an image file — works on Android, Windows, Linux, macOS, iOS, web.
+  file_picker: ^8.1.2
+
+  # Live camera capture on phones (Android/iOS). Ignored on desktop.
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model.onnx
+    - assets/classes.json
+    - assets/remedies.json
