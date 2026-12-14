@@ -134,3 +134,8 @@ flutter build windows --release   REM -> build\windows\x64\runner\Release\  (zip
 | `lib/core/diagnosis_service.dart` | orchestrator (`CropCareApp.diagnose`) |
 | `lib/ui/home_page.dart` | the screen: pickers, dropdowns, slider |
 | `lib/ui/result_cards.dart` | `CardRenderer` — advice cards + confidence bars |
+
+## Status
+
+- **Currently bundled:** 4-crop model (tomato, potato, rice, cotton), fully working.
+- **Trained & rolling out:** an expanded 10-crop / 46-class model (adds sugarcane, millet, mango, grape, apple, banana) at 99.6% validation accuracy, being integrated.
